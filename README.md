@@ -1,56 +1,88 @@
-# 🚀 v2rayDP Desktop
+<p align="center">
+  <img src="images/app-icon.png" alt="v2rayDP Desktop Icon" width="96" />
+</p>
 
-A modern Windows desktop VPN client built with **Electron**, **React**, **TypeScript**, and **Vite**. Powered by **sing-box**, it combines profile management, SSID-based auto-connect rules, split tunneling, VPN hotspot sharing, DNS-level ad & threat blocking, and detailed bandwidth analytics in a clean dark interface.
+<h1 align="center">v2rayDP Desktop</h1>
 
----
+<p align="center">
+  Fast, full-device VPN client for Windows with network automation, DNS ad blocking, and hotspot sharing.
+</p>
 
-### 🌟 What's Special in This Version
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%2064--bit-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 64-bit" />
+  <img src="https://img.shields.io/badge/Installer-Windows%20Setup-2563eb?style=flat-square" alt="Windows Setup" />
+</p>
 
-* 🔋 **New Battery Saving Options**: Added **Battery Saver Mode** (pauses auto-latency tests, reduces background polling, disables UI animations, and lowers engine log verbosity on battery power) alongside a configurable **Low-Battery Auto-Exit** threshold.
-* 📱 **Direct Mobile Config Import**: Added a direct mobile import option to seamlessly transfer and import VPN configurations straight from your phone to the desktop app.
-* 🛠️ **Automation System Bug Fixes**: Resolved reliability and rule-matching issues in the Master Automation Engine for smoother Wi-Fi SSID and LAN auto-connect behavior.
-* 🌐 **Expanded Config Support**: Enhanced parser and profile handling to support a much wider variety of proxy configurations and formats.
-* ⚡ **Improved Split Tunneling, Ad Blocking & Hotspot Sharing**: Upgraded traffic routing/bypass accuracy, DNS ad & threat blocking performance, and Windows Mobile Hotspot ICS sharing stability.
+<p align="center">
+  <a href="https://github.com/DinethPansiluW/v2rayDP-Desktop/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD%20LATEST%20VERSION-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest version" height="56" /></a>
+</p>
 
----
+## Overview
 
-### 📸 Screenshots
+v2rayDP Desktop secures your entire Windows internet connection through a virtual network adapter, so web browsers, desktop apps, and games are protected without manual proxy setup. It supports modern proxy links, automatic Wi-Fi and wired network rules, app exclusions, hotspot sharing, built-in ad blocking, and live data usage reports.
 
-| Home Dashboard | Direct Mobile Config Import |
-| :---: | :---: |
-| <img width="1280" height="930" alt="1" src="screenshots/1.png" /> | <img width="1282" height="915" alt="8" src="screenshots/8.png" /> |
-| **Home Dashboard** — Real-time download/upload speeds, session data, latency, VLESS/WS/TLS profiles & live engine logs | **Direct Mobile Import** — Transfer and import VPN configurations directly from your mobile device to desktop |
+## Screenshots
 
-| Master Automation Engine | Exclude & Split Tunneling |
-| :---: | :---: |
-| <img width="1290" height="917" alt="2" src="screenshots/2.png" /> | <img width="1283" height="921" alt="3" src="screenshots/3.png" /> |
-| **Network Automation** — Auto-connect/disconnect rules based on active Wi-Fi SSID or LAN connections | **Exclude & Split Tunneling** — Per-network bypass rules, LAN bypass, QUIC (UDP 443) blocking & 1-click domain presets |
+<table align="center">
+  <tr>
+    <th align="center">Home Dashboard</th>
+    <th align="center">More Options Menu</th>
+    <th align="center">Automation Rules</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/main-screen.png" alt="Home Dashboard" width="270" /></td>
+    <td align="center"><img src="images/main-options-menu.png" alt="More Options Menu" width="270" /></td>
+    <td align="center"><img src="images/automation-rules.png" alt="Automation Rules" width="270" /></td>
+  </tr>
+  <tr>
+    <td align="center">Connect fast, pick nodes, and view live speeds.</td>
+    <td align="center">Import links, scan QR codes, or backup configs.</td>
+    <td align="center">Set automatic rules for trusted Wi-Fi and LAN.</td>
+  </tr>
+</table>
 
-| Hotspot & Local Network Sharing | DNS Ad & Threat Blocking |
-| :---: | :---: |
-| <img width="1287" height="915" alt="4" src="screenshots/4.png" /> | <img width="1287" height="920" alt="5" src="screenshots/5.png" /> |
-| **Hotspot & Network Sharing** — Share VPN via Direct ICS TUN bridging or local SOCKS5/HTTP proxy (`10808`) | **DNS Ad & Threat Blocking** — Fast-fail NXDOMAIN blocking with 66,000+ domains, tracker/ad filtering & strict mode |
+<table align="center">
+  <tr>
+    <th align="center">DNS Ad Blocking</th>
+    <th align="center">App Settings</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/ad-blocking.png" alt="DNS Ad Blocking" width="270" /></td>
+    <td align="center"><img src="images/settings-screen.png" alt="App Settings" width="270" /></td>
+  </tr>
+  <tr>
+    <td align="center">Block ads and trackers with quick domain checks.</td>
+    <td align="center">Choose VPN mode, DNS servers, tray, and backups.</td>
+  </tr>
+</table>
 
-| Data Usage Analytics | Application & Battery Settings |
-| :---: | :---: |
-| <img width="1282" height="917" alt="6" src="screenshots/6.png" /> | <img width="1283" height="920" alt="7" src="screenshots/7.png" /> |
-| **Data Usage Analytics** — Daily, monthly & custom-range RX/TX charts, peak usage stats & CSV export | **Settings & Power Management** — Windows startup task, system tray behavior, Battery Saver Mode & low-battery auto-exit |
+## Features
 
----
+- **Full-Device VPN & System Proxy** — Route all Windows traffic through the virtual adapter or switch to fast System Proxy mode when needed.
+- **Easy Server Import & QR Sharing** — Import server links, files, or subscriptions from clipboard, or send configs straight from your phone over Wi-Fi.
+- **Wi-Fi & Wired Network Automation** — Automatically connect, switch profiles, or disconnect based on your Wi-Fi network or Ethernet connection.
+- **App Exclude & Split Tunneling** — Let selected Windows programs or domains bypass the tunnel for direct local speeds.
+- **Hotspot & LAN Sharing** — Share your protected VPN connection with nearby phones, tablets, or smart TVs over Windows Hotspot.
+- **DNS Ad & Threat Blocking** — Filter ads, trackers, and harmful domains automatically and test any domain in one click.
+- **Live Data Usage & Battery Protection** — Track daily traffic by server and enable Battery Saver or low-battery auto-exit when unplugged.
+- **Clean Windows Installer** — Per-user setup with no administrator rights needed, Desktop and Start Menu shortcuts, and a smart install folder that installs straight into an empty folder, creates its own app folder if the chosen folder already has other files, and if an older version is found in the chosen folder it removes the old version completely and installs the new one, keeping your settings.
 
-### ✨ Key Features
+## Download and Installation
 
-* ⚡ **Dashboard & Profile Management**: Monitor live download/upload speeds, session usage, connection duration, and server latency (`ms`) while managing multi-protocol proxy profiles with quick QR code, clipboard, and direct mobile import actions.
-* 📱 **Direct Mobile Import**: Quickly send VPN links and configurations straight from your phone over local Wi-Fi without manual copy-pasting.
-* 🤖 **Master Automation Engine**: Automatically triggers VPN actions (`Connect VPN`, `Do not connect`, etc.) using priority-ordered Wi-Fi SSID and LAN rules with fallback handling.
-* 🔀 **Exclude & Split Tunneling**: Route selected apps, local LAN devices, or specific domains directly outside the VPN tunnel, complete with per-Wi-Fi rule profiles, QUIC (UDP 443) blocking, and 1-click presets (YouTube & CDN, Netflix, Spotify, Twitch, Local TLDs).
-* 📡 **Hotspot & Local Network Sharing**: Share your encrypted VPN connection with phones, consoles, and smart TVs via **Direct ICS TUN Bridging** or a local **SOCKS5/HTTP Proxy** on port `10808`, with built-in diagnostics, auto-start, and disconnect recovery.
-* 🛡️ **DNS Ad & Threat Blocking**: Block ads, telemetry trackers, and phishing/malware domains at the DNS & TUN layer via sing-box fast-fail (`NXDOMAIN`) with offline-seeded lists, live sinkhole counters, and optional Strict Mode.
-* 📊 **Detailed Data Usage Analytics**: Track RX/TX bandwidth consumption across Today, Day, Month, Year, or Custom Ranges with daily averages, peak usage highlights, visual bar charts, and one-click CSV export.
-* 🔋 **System Tray & Battery Saver Controls**: Launch silently on Windows startup via Task Scheduler, keep the VPN running in the system tray on close, enable Battery Saver Mode (pauses auto-latency checks, reduces polling, disables animations), and set a low-battery auto-exit threshold.
+Get the latest Windows installer from the [Latest Release](https://github.com/DinethPansiluW/v2rayDP-Desktop/releases/latest) page.
 
----
+- **Windows Installer (.exe)** — Standard setup wizard with Desktop and Start Menu shortcuts.
+  - If an older version is found in the folder you choose, the installer removes the old version's files and installs the new version there, keeping your settings. For a new install, it installs directly into an empty folder. If your chosen folder already contains other files, it automatically creates a new app folder inside it, so your own files are never touched.
 
-### ⚠️ Disclaimer
+**System Requirements:** Windows 10 or Windows 11 (64-bit).
 
-Use this software responsibly and only in accordance with applicable laws, network policies, and service terms.
+## Developer
+
+**Dineth Pansilu Wickramasinghe** (`@DinethPansiluW`)
+
+- GitHub: [https://github.com/DinethPansiluW](https://github.com/DinethPansiluW)
+- LinkedIn: [https://www.linkedin.com/in/dinethpansiluw](https://www.linkedin.com/in/dinethpansiluw)
+- Telegram: [https://t.me/DinethPansiluW](https://t.me/DinethPansiluW)
+- Instagram: [https://instagram.com/DinethPansiluW](https://instagram.com/DinethPansiluW)
+- Facebook: [https://facebook.com/DinethPansiluW](https://facebook.com/DinethPansiluW)
+- WhatsApp: [https://wa.me/DinethPansiluW](https://wa.me/DinethPansiluW)
